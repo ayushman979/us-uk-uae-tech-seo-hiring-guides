@@ -68,6 +68,30 @@ Each guide covers one city and topic, and links to at most one related service p
 - [Questions to Ask an iOS App Developer Before Hiring in London](questions-to-ask-an-ios-app-developer-before-hiring-in-london.md)
 - [Designing iOS Apps That Feel Native: Notes for London Product Teams](london/designing-ios-apps-that-feel-native-notes-for-london-product-teams.md)
 
+
+## Batch 2 location guides (Dubai iOS and Android, New York and London Flutter, Dallas, Seattle, Austin, San Francisco)
+
+- [Planning a Native iOS App in Dubai: A Scoping Checklist](planning-a-native-ios-app-in-dubai-a-scoping-checklist.md)
+- [iOS App Project Brief Template for Dubai Businesses](ios-app-project-brief-template-for-dubai-businesses.md)
+- [Planning a Flutter App in New York: A Scoping Checklist](planning-a-flutter-app-in-new-york-a-scoping-checklist.md)
+- [Flutter App Project Brief Template for New York Businesses](flutter-app-project-brief-template-for-new-york-businesses.md)
+- [Planning a Flutter App in London: A Scoping Checklist](planning-a-flutter-app-in-london-a-scoping-checklist.md)
+- [Flutter App Project Brief Template for London Businesses](flutter-app-project-brief-template-for-london-businesses.md)
+- [Planning an Android App in Dubai: A Scoping Checklist](planning-an-android-app-in-dubai-a-scoping-checklist.md)
+- [Android App Project Brief Template for Dubai Businesses](android-app-project-brief-template-for-dubai-businesses.md)
+- [Planning a Mobile App in Dallas: A Scoping Checklist Before You Hire](planning-a-mobile-app-in-dallas-a-scoping-checklist-before-you-hire.md)
+- [Mobile App Project Brief Template for Dallas Businesses](mobile-app-project-brief-template-for-dallas-businesses.md)
+- [Planning a Mobile App in Seattle: A Scoping Checklist Before You Hire](planning-a-mobile-app-in-seattle-a-scoping-checklist-before-you-hire.md)
+- [Mobile App Project Brief Template for Seattle Businesses](mobile-app-project-brief-template-for-seattle-businesses.md)
+- [Local SEO Checklist for Austin Businesses](local-seo-checklist-for-austin-businesses.md)
+- [SEO Audit Template for Austin Websites](seo-audit-template-for-austin-websites.md)
+- [Local SEO Checklist for San Francisco Businesses](local-seo-checklist-for-san-francisco-businesses.md)
+- [SEO Audit Template for San Francisco Websites](seo-audit-template-for-san-francisco-websites.md)
+- [Local SEO Checklist for Dallas Businesses](local-seo-checklist-for-dallas-businesses.md)
+- [SEO Audit Template for Dallas Websites](seo-audit-template-for-dallas-websites.md)
+- [Local SEO Checklist for Seattle Businesses](local-seo-checklist-for-seattle-businesses.md)
+- [SEO Audit Template for Seattle Websites](seo-audit-template-for-seattle-websites.md)
+
 ## About
 
 Guides maintained by Ayushman Singh, founder of Backlinks Work, an India-based (Lucknow) agency founded in January 2024 that serves US, UK and UAE clients remotely.
