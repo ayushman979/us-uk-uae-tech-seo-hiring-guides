@@ -92,6 +92,31 @@ Each guide covers one city and topic, and links to at most one related service p
 - [Local SEO Checklist for Seattle Businesses](local-seo-checklist-for-seattle-businesses.md)
 - [SEO Audit Template for Seattle Websites](seo-audit-template-for-seattle-websites.md)
 
+
+## Final batch location guides
+
+- [Local SEO Checklist for Houston Businesses](local-seo-checklist-for-houston-businesses.md)
+- [SEO Audit Template for Houston Websites](seo-audit-template-for-houston-websites.md)
+- [Local SEO Checklist for Atlanta Businesses](local-seo-checklist-for-atlanta-businesses.md)
+- [SEO Audit Template for Atlanta Websites](seo-audit-template-for-atlanta-websites.md)
+- [Local SEO Checklist for Miami Businesses](local-seo-checklist-for-miami-businesses.md)
+- [SEO Audit Template for Miami Websites](seo-audit-template-for-miami-websites.md)
+- [Local SEO Checklist for Rochester, NY Businesses](local-seo-checklist-for-rochester-ny-businesses.md)
+- [SEO Audit Template for Rochester, NY Websites](seo-audit-template-for-rochester-ny-websites.md)
+- [Local SEO Checklist for Texas Businesses](local-seo-checklist-for-texas-businesses.md)
+- [SEO Audit Template for Texas Websites](seo-audit-template-for-texas-websites.md)
+- [Local SEO Checklist for Manchester Businesses](local-seo-checklist-for-manchester-businesses.md)
+- [SEO Audit Template for Manchester Websites](seo-audit-template-for-manchester-websites.md)
+- [Local SEO Checklist for Birmingham Businesses](local-seo-checklist-for-birmingham-businesses.md)
+- [SEO Audit Template for Birmingham Websites](seo-audit-template-for-birmingham-websites.md)
+- [Local SEO Checklist for Leeds Businesses](local-seo-checklist-for-leeds-businesses.md)
+- [SEO Audit Template for Leeds Websites](seo-audit-template-for-leeds-websites.md)
+- [Local SEO Checklist for Sharjah Businesses](local-seo-checklist-for-sharjah-businesses.md)
+- [SEO Audit Template for Sharjah Websites](seo-audit-template-for-sharjah-websites.md)
+- [Planning a Native iOS App in San Francisco: A Scoping Checklist](planning-a-native-ios-app-in-san-francisco-a-scoping-checklist.md)
+- [iOS App Project Brief Template for San Francisco Businesses](ios-app-project-brief-template-for-san-francisco-businesses.md)
+- [Local SEO Checklist for New York Businesses](local-seo-checklist-for-new-york-businesses.md)
+
 ## About
 
 Guides maintained by Ayushman Singh, founder of Backlinks Work, an India-based (Lucknow) agency founded in January 2024 that serves US, UK and UAE clients remotely.
